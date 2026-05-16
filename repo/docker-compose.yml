@@ -1,0 +1,9 @@
+services:
+  web:
+    build: .
+    ports:
+      - "32701:32701"
+    environment:
+      - PORT=32701
+      - DB_PATH=/app/database.sqlite
+      - NODE_ENV=production
